@@ -18,8 +18,8 @@
     },
     {
       "label": "Servers Failed Over to Romford DC",
-      "complete": 67,
-      "total": 109,
+      "complete": 70,
+      "total": 108,
       "unitLabel": "servers",
       "doneLabel": "Failed Over",
       "color": "#f59e42"
@@ -1565,5 +1565,5 @@
     }
   ],
   "issues": [],
-  "asOf": "04 Dec 2026 14:16"
+  "asOf": "04 Dec 2026 14:17"
 }
