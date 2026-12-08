@@ -1216,10 +1216,10 @@
       "name": "LonDNS02",
       "location": "London, UK",
       "role": "External DNS",
-      "status": "To Be Decom",
+      "status": "Decommissioned",
       "migrationDate": "",
       "app": "",
-      "notes": "Internal DNS forwards in place for Infoblox - External being done by Shaz w/c 30th"
+      "notes": "BG closed down server- Internal DNS forwards in place for Infoblox - External being done by Shaz w/c 30th"
     },
     {
       "name": "LonDoorSec03",
