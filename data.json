@@ -1324,7 +1324,7 @@
       "name": "NYCPRNLOG01",
       "location": "New York, NY, USA",
       "role": "Print Server - PrinterLogic Service Client",
-      "status": "To Be Decom",
+      "status": "Decommissioned",
       "migrationDate": "",
       "app": "",
       "notes": ""
@@ -1565,5 +1565,5 @@
     }
   ],
   "issues": [],
-  "asOf": "16 Dec 2026 16:16"
+  "asOf": "16 Dec 2026 16:17"
 }
