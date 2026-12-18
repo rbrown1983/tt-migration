@@ -739,7 +739,7 @@
       "name": "LeeCASHyb201",
       "location": "Leeds, UK",
       "role": "Exchange Server",
-      "status": "Replicating",
+      "status": "Replicated",
       "migrationDate": "2026-11-27",
       "app": "",
       "notes": "Currently planned for w/c 30th"
@@ -1565,5 +1565,5 @@
     }
   ],
   "issues": [],
-  "asOf": "18 Dec 2026 09:48"
+  "asOf": "18 Dec 2026 09:59"
 }
